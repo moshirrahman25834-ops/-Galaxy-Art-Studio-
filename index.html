@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Galaxy Art Studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#05050f;color:white;font-family:Georgia,serif;}
+nav{position:fixed;top:0;width:100%;background:rgba(5,5,15,0.9);padding:15px 30px;display:flex;justify-content:space-between;align-items:center;z-index:999;border-bottom:1px solid #c084fc33;}
+nav h2{color:#c084fc;font-size:20px;}
+nav a{color:#aaa;text-decoration:none;margin-left:20px;font-size:14px;}
+nav a:hover{color:#c084fc;}
+.hero{height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;}
+.hero img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.5;}
+.hero-content{position:relative;z-index:2;padding:20px;}
+.hero h1{font-size:48px;color:#c084fc;text-shadow:0 0 30px #c084fc;margin-bottom:15px;}
+.hero p{font-size:18px;color:#ddd;margin-bottom:30px;}
+.btn{background:linear-gradient(135deg,#7c3aed,#c084fc);padding:12px 30px;border-radius:25px;color:white;text-decoration:none;font-size:16px;}
+.about{padding:80px 30px;display:flex;gap:30px;align-items:center;flex-wrap:wrap;}
+.about img{width:100%;max-width:400px;border-radius:15px;border:2px solid #c084fc33;}
+.about-text h2{color:#c084fc;font-size:32px;margin-bottom:20px;}
+.about-text p{color:#ccc;line-height:1.8;font-size:16px;}
+.articles{padding:60px 30px;background:#0a0a1a;}
+.articles h2{color:#c084fc;font-size:32px;text-align:center;margin-bottom:40px;}
+.article-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.article-card{background:#111;border-radius:15px;overflow:hidden;width:300px;border:1px solid #c084fc22;}
+.article-card img{width:100%;height:180px;object-fit:cover;}
+.article-card .content{padding:15px;}
+.article-card h3{color:#c084fc;margin-bottom:10px;}
+.article-card p{color:#aaa;font-size:14px;line-height:1.6;}
+.article-card .tag{background:#7c3aed33;color:#c084fc;padding:4px 10px;border-radius:10px;font-size:12px;display:inline-block;margin-top:10px;}
+.gallery{padding:60px 30px;}
+.gallery h2{color:#c084fc;font-size:32px;text-align:center;margin-bottom:40px;}
+.gallery-grid{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;}
+.gallery-grid img{width:250px;height:250px;object-fit:cover;border-radius:10px;cursor:pointer;transition:transform 0.3s;border:1px solid #c084fc33;}
+.gallery-grid img:hover{transform:scale(1.05);}
+.lightbox{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;justify-content:center;align-items:center;}
+.lightbox img{max-width:95%;max-height:95%;}
+.prompts{padding:60px 30px;background:#0a0a1a;}
+.prompts h2{color:#c084fc;font-size:32px;text-align:center;margin-bottom:40px;}
+.prompt-card{background:#111;border-radius:15px;padding:20px;margin-bottom:15px;border:1px solid #c084fc22;}
+.prompt-card h3{color:#c084fc;margin-bottom:10px;}
+.prompt-card code{background:#1a1a2e;padding:10px;border-radius:8px;display:block;color:#aaa;font-size:13px;line-height:1.6;}
+.contact{padding:60px 30px;text-align:center;}
+.contact h2{color:#c084fc;font-size:32px;margin-bottom:20px;}
+.contact p{color:#ccc;margin:8px 0;font-size:16px;}
+footer{background:#05050f;padding:20px;text-align:center;color:#aaa;border-top:1px solid #c084fc22;}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>🌌 Galaxy Art Studio</h2>
+<div>
+<a href="#about">About</a>
+<a href="#articles">Articles</a>
+<a href="#gallery">Gallery</a>
+<a href="#prompts">Prompts</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+<img src="file_000000003bd07208be3651f0ca1f6a9b.png" alt="hero">
+<div class="hero-content">
+<h1>🌌 Galaxy Art Studio</h1>
+<p>Where Imagination Meets the Cosmos</p>
+<a href="#gallery" class="btn">Explore Art</a>
+</div>
+</div>
+
+<!-- About -->
+<div class="about" id="about">
+<img src="file_000000003e3c71fa83c4c30df8e81e24.png" alt="about">
+<div class="about-text">
+<h2>✨ About Us</h2>
+<p>Galaxy Art Studio is a creative space where science fiction meets fantasy art. We create breathtaking AI-generated artwork that transports you to distant galaxies, alien worlds, and mystical realms beyond imagination.</p>
+<br>
+<p>Every piece tells a story — of civilizations yet undiscovered, of cosmic forces beyond comprehension, of beauty that exists at the edge of the universe.</p>
+</div>
+</div>
+
+<!-- Articles -->
+<div class="articles" id="articles">
+<h2>📖 Featured Articles</h2>
+<div class="article-grid">
+<div class="article-card">
+<img src="file_000000004058619a88bfabae05a00b84.png" alt="article1">
+<div class="content">
+<h3>The Art of Cosmic Creation</h3>
+<p>How AI is revolutionizing the way we imagine and create science fiction artwork for the modern era.</p>
+<span class="tag">Sci-Fi Art</span>
+</div>
+</div>
+<div class="article-card">
+<img src="file_000000003bd07208be3651f0ca1f6a9b.png" alt="article2">
+<div class="content">
+<h3>Exploring Alien Worlds</h3>
+<p>A journey through the imagination — discovering alien landscapes and civilizations through AI art generation.</p>
+<span class="tag">Fantasy</span>
+</div>
+</div>
+<div class="article-card">
+<img src="file_000000003e3c71fa83c4c30df8e81e24.png" alt="article3">
+<div class="content">
+<h3>The Galaxy Artist</h3>
+<p>Inside the creative process of building stunning galactic art using the power of artificial intelligence.</p>
+<span class="tag">AI Art</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Gallery -->
+<div class="gallery" id="gallery">
+<h2>🎨 Art Gallery</h2>
+<div class="gallery-grid" id="galleryGrid"></div>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+<img id="lightboxImg" src="">
+</div>
+
+<!-- Prompts -->
+<div class="prompts" id="prompts">
+<h2>💡 AI Art Prompts</h2>
+<div class="prompt-card">
+<h3>🌌 Galaxy Landscape</h3>
+<code>Epic sci-fi galaxy landscape, spiral nebula with purple and gold colors, multiple planets, alien terrain in foreground, cinematic lighting, ultra realistic, 8K</code>
+</div>
+<div class="prompt-card">
+<h3>🏰 Fantasy City</h3>
+<code>Fantasy alien city with crystal spires, purple nebula sky, floating islands, golden light reflections on water, epic scale, cinematic composition, ultra detailed</code>
+</div>
+<div class="prompt-card">
+<h3>🎨 Artist Studio</h3>
+<code>Fantasy artist workspace, painting galaxy on canvas, medieval castle outside window, candlelight atmosphere, mystical books and artifacts, ultra realistic</code>
+</div>
+</div>
+
+<!-- Contact -->
+<div class="contact" id="contact">
+<h2>📞 Contact Us</h2>
+<p>📧 moshirrahman25834@gmail.com</p>
+<p>📞 01715223099</p>
+<p>📞 01628261999</p>
+<p>🌐 Galaxy Art Studio — Bangladesh</p>
+</div>
+
+<footer>
+<p>© 2026 Galaxy Art Studio | Where Imagination Meets the Cosmos 🌌</p>
+</footer>
+
+<script>
+fetch('https://api.github.com/repos/moshirrahman25834-ops/-Galaxy-Art-Studio-/contents/')
+.then(r=>r.json())
+.then(files=>{
+files.filter(f=>f.name.match(/\.(png|jpg|jpeg)$/i))
+.forEach(f=>{
+var img=document.createElement('img');
+img.src=f.download_url;
+img.onclick=function(){
+document.getElementById('lightboxImg').src=this.src;
+document.getElementById('lightbox').style.display='flex';
+};
+document.getElementById('galleryGrid').appendChild(img);
+});
+});
+</script>
+</body>
+</html>
